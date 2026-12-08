@@ -1,0 +1,9 @@
+name,cost,build_time,population_impact,strategic_value,science_value,economic_value,Food,Water,Energy,Fuel,Medicine,RareMinerals,ConstrMaterials
+EnergyPlant,400,120,0,1,0,2,0,0,40,0,0,0,0
+Farm,250,96,0,0.5,0,1,30,0,0,0,0,0,0
+Hospital,500,144,2000,1,0,0,0,0,0,0,10,0,0
+Factory,600,168,0,1,0,4,0,0,0,0,0,0,25
+DefenseSystem,700,200,0,6,0,0,0,0,0,0,0,0,0
+ResearchStn,800,240,0,1,8,1,0,0,0,0,0,0,0
+Spaceport,900,220,0,3,0,2,0,0,0,0,0,0,0
+MiningFacility,450,120,0,0.5,0,2,0,0,0,0,0,20,0

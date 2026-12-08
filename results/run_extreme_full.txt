@@ -1,0 +1,33 @@
+
+================ CHRONOS NEXUS REPORT (extreme, seed 1) ================
+Galaxy: 100000 planets, 1000000 routes, 50000 given missions, 70000 spacecraft, dataset generated in 7027 ms
+Meta-optimizer choices: routing=A*+ALT | allocation=min-cost-flow(SSP) | scheduling=ls (m=324604) | infrastructure=b&b(limit) | re-planning=incremental
+
+-- Civilization score --
+Total civilization score        : 835.7 / 1000
+  survival 0.9988 | resource security 0.9986 | economic 0.627 | science 0.575 | territory 1.000 | mission success 0.8856
+Population survival rate        : 99.88 %
+
+-- Operations --
+Resources delivered             : 50806628 units
+Resource shortages              : 2561905 units (0.146 % of consumption)
+Resource waste                  : 18459595 units (0.726 % of production)
+Missions (non-cancelled)        : 338801 | on time 299090 | late 7778 | lost/failed 9876 | unserved(delayed) 11982 | unfinished 10075 | cancelled by re-plan 20074
+Completed missions              : 306868 | Failed missions (lost+late+unserved): 29636
+Total distance / fuel / cost    : 17919652 / 19400741 / 93043786 | total risk (sum of route risk) 40848.8
+Predicted shortages (t=0)       : 62088 (46966108 units) -> 299578 proactive flow missions; 61629 facilities built (value 13666883, cost 23692217)
+
+-- Search effort --
+Graph nodes explored            : 582125074
+Candidate solutions evaluated   : 19960692
+States explored                 : 327232
+Search-space reduction          : routing(A* vs Dijkstra) 89.6 % | scheduling(K-candidates, log-space) 82.6 % | allocation(terminal arcs) 99.99 % | infrastructure 100.00 %
+Scheduler objective             : greedy 67223874 -> GA 67223874 -> local search 68040691 (surrogate) -> exact after repair 64135981
+
+-- Dynamic re-planning --
+Dynamic events handled          : 300 | average re-planning time 1134.858 ms | total re-planning 340457.4 ms
+Decisions invalidated/recomputed: 119 | decisions kept unchanged (cumulative): 10078163 | deviation-triggered moves: 8280
+
+-- Resources --
+Initial planning time           : 478137 ms (routing 1085529 | allocation 21025 | scheduling 452278 | infrastructure 649)
+Total execution time            : 1426145 ms | peak memory 748.8 MB (RSS)
