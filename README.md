@@ -26,7 +26,7 @@ run_bench.sh     reproduces every table below (results/*.md)
 make                                   # g++ -O2 -std=c++17  ->  ./chronos  ./tests_bin
 make test                              # 64 checks
 ./chronos run small                    # also: tiny | medium | large | extreme
-./chronos run medium --seed 7 --out out_dir      # writes missions.csv, infrastructure.csv, predicted_shortages.csv
+./chronos run medium --seed 7 --out out_dir      # writes missions.csv, spacecraft_assignments.csv, resource_allocation.csv, infrastructure.csv, predicted_shortages.csv, replanning_log.csv and civilization_plan.txt
 ./chronos load data/sample_small       # run the planner on galaxy data read from CSV files (section 4b)
 ./chronos export medium my_galaxy      # write a generated galaxy in the same CSV format
 ./chronos gen extreme                  # generate only; prints counts (planets, routes, wormholes, ships, ...)
